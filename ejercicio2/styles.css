@@ -1,0 +1,15 @@
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+}
+
+#resultado strong {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 1.05rem;
+}
